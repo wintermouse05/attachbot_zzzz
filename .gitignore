@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment files (keep .env.sample)
+.env
+!.env.sample
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs (keep directory structure)
+logs/*.log
+logs/*.json
+!logs/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
